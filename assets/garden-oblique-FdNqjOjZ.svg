@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1044" height="621" viewBox="0 0 1044 621" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>花园斜拍参考图的可见轮廓</title>
+  <desc>按现场提供的斜拍截图标绘。实线定位檐角、屋面、广场、路缘和步道，虚线表示受树冠遮挡的部分。底色仅用来区分区域。</desc>
+  <defs>
+    <pattern id="slats" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#6f929f" d="M0 1H4" opacity=".39"/>
+    </pattern>
+    <pattern id="beds" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.2" fill="#649487"/>
+    </pattern>
+    <g id="point" stroke="#fff" stroke-width="1.8" fill="#00b99b">
+      <circle r="5.5"/><circle r="2" stroke="none" fill="#153346"/>
+    </g>
+  </defs>
+  <rect width="1044" height="621" fill="#132e3d"/>
+  <path fill="#1c4947" d="M247 122 701 29 912 324 1044 349V621H129Z"/>
+  <g stroke="#64969d" stroke-width="2">
+    <path fill="#193748" d="M686 -12 774 2 1048 310 1044 347 889 304Z"/>
+    <path d="m771 84 81 5 76 113-73-20zm76 12 46-1 69 79m8-30 74 19m-60 1 60 17m-41 0 41 13m-222 22 85 106"/>
+    <path fill="#123040" d="M-9 118 201 104 389 280 143 336ZM-19 24 179 15 234 104 249 149 -6 151Z"/>
+    <path d="m-4 47 157-7 36 43-193 4m254-97 70 96 33 8"/>
+  </g>
+  <g stroke-width="2">
+    <path fill="#244e50" stroke="#679890" d="M382 256 702 231 805 341 497 369Z"/>
+    <path stroke="#b4ceca" fill="#3a5862" d="m545 273 61-4 59 65-69 8Z"/>
+    <path fill="#37595c" stroke="#a2c0bc" d="m402 298 131-8 21 21-133 10zm199-11 140-9 16 17-139 10zm-142 46 326-23 10 13-306 23Z"/>
+    <g fill="#163e3c" stroke="#5e9a7a">
+      <path d="m409 286 115-7 8 10-108 8zm33 34 114-7 13 13-108 7zm175-50 111-6 12 10-111 8zm21 31 114-7 11 10-117 9z"/>
+      <path d="M522 343 780 324 855 364 777 437 642 531 550 466Z" fill="url(#beds)" stroke-dasharray="5 6"/>
+    </g>
+  </g>
+  <g stroke="#9fc4d6" stroke-width="2">
+    <path fill="#25455b" d="M269 4 390 155 740 142 710 252 388 269 300 146Z"/>
+    <path fill="url(#slats)" d="M390 155 740 142 710 252 388 269Z"/>
+    <path d="M390 155 388 269M462 152 451 267M535 149 518 262M604 147 582 260M671 145 647 255M281 64 385 195M288 108 381 233"/>
+    <path fill="#3b6172" stroke="#d7eced" stroke-width="3" d="M269 4 562 -6 740 142 390 155Z"/>
+    <path fill="#355f57" stroke="#99beb9" d="M306 21 567 11 696 129 404 137Z"/>
+    <path fill="#5d7984" d="M387 20 481 16 591 131 491 134ZM480 16 522 15 639 130 595 132Z"/>
+    <path d="m473 45 64 71M433 58 474 106M518 60 528 58" opacity=".84"/>
+  </g>
+  <g stroke="#93b8ac">
+    <path fill="#24584f" d="M533 344C572 339 610 338 634 347L677 373Q690 405 654 418C609 425 565 407 547 393Z"/>
+    <path d="M515 351Q567 333 595 348T639 358M551 373Q552 357 575 361T609 369Q621 369 632 379L659 408M573 399 596 376M607 398Q615 421 654 408" stroke="#d9ceb0" stroke-width="4"/>
+    <path d="M569 385Q587 365 609 378L599 396 578 396Z" fill="#167684" stroke="#77d6cb" stroke-width="2"/>
+    <path d="M592 396 604 386" stroke="#f1e9d5" stroke-width="5"/>
+    <path fill="#264550" d="M632 349 638 374 667 399 692 398 695 377Z"/>
+    <path fill="#bfd3d1" stroke="#fafffc" stroke-width="2.5" d="M632 349 662 347 695 376 661 379Z"/>
+    <path d="M558 367Q539 384 556 402L588 421 617 446 657 450 704 413 758 450M710 344Q721 376 749 407L773 422" stroke="#87bc9a" stroke-width="2" stroke-dasharray="4 6"/>
+  </g>
+  <g stroke-width="2">
+    <path fill="#112d39" stroke="#71948f" d="M626 621Q729 507 837 467T1044 402V621Z"/>
+    <path fill="#325656" stroke="#559078" d="M764 524Q874 448 1044 422V621H897Z"/>
+    <path fill="#294857" stroke="#92b9b6" d="M534 621Q616 587 675 524C817 404 930 384 1044 371V401Q865 424 740 523L651 621Z"/>
+    <path stroke="#ffce84" stroke-width="3" d="M632 564Q711 496 766 456C858 400 957 383 1044 373M695 553Q830 436 961 417T1044 402"/>
+    <path stroke="#efcb8c" stroke-width="3" d="M833 519Q896 549 943 564L1038 614" stroke-dasharray="10 7"/>
+    <path stroke="#86b7a0" d="M889 537Q973 470 1044 506M940 480Q1003 453 1045 454M425 452 612 602 650 587 524 490"/>
+  </g>
+  <g stroke="#a9c8d7" stroke-width="2">
+    <path fill="#19374c" d="M-5 146 312 227 550 454 512 621H-2Z"/>
+    <path d="M106 515 112 622M393 473 360 625M320 468 299 622M137 360 144 621M268 342 267 517M272 390 141 405M273 438 143 456M268 488 139 513M273 532 143 555M272 576 151 611"/>
+    <path fill="url(#slats)" d="M393 473 550 454 512 621 358 621Z"/>
+    <path stroke="#e0edee" stroke-width="3" fill="#365d70" d="M-6 149 236 135 305 224 550 454 391 478 269 344 139 357 224 493 104 511 -7 357Z"/>
+    <path fill="#325851" stroke="#89b4a9" d="M-5 289 282 257 505 441 402 456 282 324 104 342 189 479 115 493Z"/>
+    <path d="M-3 180 195 165 240 217 19 234ZM43 288 195 270 233 297 54 316Z"/>
+  </g>
+  <g>
+    <use href="#point" x="269" y="4"/><use href="#point" x="390" y="155"/><use href="#point" x="740" y="142"/>
+    <use href="#point" x="550" y="454"/><use href="#point" x="104" y="511"/><use href="#point" x="662" y="363"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#e7f5f7" stroke="#132e3d" stroke-width="4" paint-order="stroke">
+    <text x="553" y="298">楼前广场</text>
+    <text x="710" y="368">小屋</text>
+    <text x="577" y="437">池边小径</text>
+    <text x="895" y="382" fill="#ffda97">环山路</text>
+    <text x="952" y="552" fill="#ffda97">坡脚步道</text>
+  </g>
+</svg>
